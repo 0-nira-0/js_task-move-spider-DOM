@@ -1,0 +1,2 @@
+document.addEventListener("click",function(t){var e=t.target.closest(".wall");if(e){var i=document.querySelector(".spider"),n=e.getBoundingClientRect(),c=i.getBoundingClientRect(),a=t.clientX-n.left-c.width/2,h=t.clientY-n.top-c.height/2;h=Math.max(0,Math.min(h,n.height-c.height)),a=Math.max(0,Math.min(a,n.width-c.width)),i.style.top="".concat(h,"px"),i.style.left="".concat(a,"px")}});
+//# sourceMappingURL=index.526fe153.js.map
